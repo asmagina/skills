@@ -46,9 +46,7 @@ Your memory may only add what the transcript cannot hold: paths and states you c
 
 ## Rules
 
-- Save it into `<repo>/.handoffs/`. On a machine with the work vault, that path is a symlink to `<vault>/<repo-name>/.handoffs/`,
-  shared by every worktree of the repo, and git ignores it. If the repo has no `.handoffs` link yet, run
-  `~/.dotfiles/bin/handoffs-to-vault <repo>` first. Without a vault, use `docs/.session_logs/handoffs/`. Name the file
+- Save it into `<repo>/docs/research/handoffs/` (repository docs, never Obsidian — user, 2026-12-30). Name the file
   `YYYY-MM-DD-<short-slug>.md`, frontmatter with `creator_session`, the date, the branch and the task.
 - NEVER write it to /tmp, /var/tmp or a harness scratchpad directory: the user cannot see those paths and tmpreaper deletes them.
 - Every decision states its reason: her reasoning quoted from the chat (search the slices for it, not only the sentence that

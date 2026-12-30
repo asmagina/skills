@@ -54,7 +54,7 @@ The session is done when the frontier is empty: every branch of the design tree 
 
 Decisions that live only in the chat get lost. Keep a decision log file for the whole session.
 
-**Where.** On a machine with the Obsidian work vault (`$OBSIDIAN_WORK_VAULT`, default `~/obsidian-vault`): `<vault>/<repo-name>/<YYYY-MM-DD>-grilling-<topic>.md`. Otherwise: `docs/.session_logs/drafts/grilling-<YYYY-MM-DD>-<topic>.md` (create the directory if needed).
+**Where.** In the repository: `docs/research/<YYYY-MM-DD>-grilling-<topic>.md` (create the directory if needed). Never Obsidian (user, 2026-12-30).
 
 **When.** Create the file in the same turn as the first round. After every user answer, update the file BEFORE you write the next round. Never end a turn with an answer recorded only in the chat. Tell the user the path once, when you create the file.
 
