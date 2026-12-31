@@ -46,7 +46,9 @@ Your memory may only add what the transcript cannot hold: paths and states you c
 
 ## Rules
 
-- Save it into `<repo>/docs/research/handoffs/` (repository docs, never Obsidian — user, 2026-12-30). Name the file
+- Save it into `<repo>/handoffs/` at the repository root, which is gitignored (never commit it, never push it to the
+  laptop, never Obsidian — user, 2026-12-30: «Не надо коммитить кондов, сделай git ignore их нахер. И почему они в
+  папке ресурс я вообще не понимаю»; «мне его другому агенту надо дать, нахуй мне на ноутбуке?»). Name the file
   `YYYY-MM-DD-<short-slug>.md`, frontmatter with `creator_session`, the date, the branch and the task.
 - NEVER write it to /tmp, /var/tmp or a harness scratchpad directory: the user cannot see those paths and tmpreaper deletes them.
 - Every decision states its reason: her reasoning quoted from the chat (search the slices for it, not only the sentence that
